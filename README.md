@@ -56,15 +56,12 @@ I'm an undergraduate Computer Science Engineering student passionate about build
 
 ---
 
+
 ## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Pragathi1123&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Pragathi1123&layout=compact&theme=tokyonight&hide_border=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Pragathi1123&theme=tokyonight&hide_border=true)
 
----
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Pragathi1123&layout=compact&theme=tokyonight&hide_border=true)
 
 ## ✨ Developer Quote
 
