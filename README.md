@@ -1,4 +1,3 @@
-
 # 💫 About Me
 
 Hey there! I'm Pragathi 👋
