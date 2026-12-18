@@ -71,16 +71,7 @@ I'm an undergraduate Computer Science Engineering student passionate about build
 
 
 
-## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Pragathi1123&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pragathi1123&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Pragathi1123&theme=tokyonight&hide_border=true" />
-</p>
 
 
 
