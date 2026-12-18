@@ -68,3 +68,80 @@ I'm an undergraduate Computer Science Engineering student passionate about build
 ---
 
 [![](https://visitcount.itsvg.in/api?id=Pragathi1123&icon=0&color=12)](https://visitcount.itsvg.in)
+
+# 💫 About Me
+
+Hey there! I'm Pragathi 👋
+
+I'm an undergraduate Computer Science Engineering student passionate about building practical, real-world applications. I enjoy developing software solutions, exploring emerging technologies, and transforming ideas into working projects.
+
+- 🎓 Computer Science Engineering Student at BGS College of Engineering and Technology.
+- 💻 Interested in Software Development, Artificial Intelligence and Cybersecurity.
+- 🚀 Passionate about building real-world applications and solving problems through technology.
+- 🌱 Continuously learning and exploring new technologies.
+- 🎯 Focused on improving my programming, development and problem-solving skills.
+
+---
+
+## 🚀 Featured Projects
+
+- 🏥 **CareSense AI** – AI-powered patient monitoring system integrating wearable hardware and real-time health monitoring.
+- 📚 **VTU Campus Assistant** – AI-powered academic assistant for students using Python, Streamlit, Gemini API and SQLite.
+- 🧠 **AptitudeAI** – AI-powered aptitude practice and assessment chatbot using Python, Gemini API and Streamlit.
+- 🤖 **ResolveAI** – AI-powered grievance management system.
+- 💰 **Smart Fee Management System** – Fee management application using Java, MySQL and HTML/CSS.
+
+---
+
+## 🌐 Connect With Me
+
+
+
+&#x20;  &#x20;
+
+---
+
+## 💻 Tech Stack
+
+### Programming Languages
+
+
+\
+
+
+### Web Development
+
+\
+
+
+### Database & Tools
+
+
+
+
+\
+
+
+### Frameworks & Technologies
+
+
+\
+
+
+---
+
+## 📊 GitHub Statistics
+
+
+
+
+
+---
+
+## ✨ Developer Quote
+
+> "Great things are done by a series of small things brought together."
+
+---
+
+
